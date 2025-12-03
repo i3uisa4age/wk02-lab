@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+  </head>
+  <body>
+    <head>
+      <h1>Welcome to my website</h1>
+    </head>
+    
+    <figure>
+        <br>
+<!DOCTYPE html>
+
+    <!-- TODO: สร้าง header -->
+    <header>
+      <h1>This is my portfolio</h1>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <hr />
+    </header>
+    <!-- TODO: สร้าง main ที่มี -->
+    <!-- 1. About section -->
+    <!-- - หัวข้อ -->
+    <!-- - รูปภาพตัวเอง <img> -->
+    <!-- - ข้อมูลประกอบ -->
+    <main>
+      <section id="about">
+        <h2>เกี่ยวกับฉัน</h2>
+        <img
+          src="IMG_1699.png"
+          alt="my photo"
+          style="width: 17%"
+        />
+        <p>
+          ผมเป็นนักพัฒนาเว็บไซต์ที่กำลังเรียนรู้ HTML, CSS และ JavaScript และนี้คือผลงานของผมที่เคยทำไว้
+        </p>
+      </section>
+      <!-- 2. Portfolio section -->
+      <!-- - List of projects ใช้ <figure> และ <figcaption> -->
+      <section id="portfolio">
+        <h2>ผลงานของฉัน</h2>
+        <figure>
+          <img
+            src="ภาพถ่ายหน้าจอ 2568-12-03 เวลา 15.42.21.png"
+            alt="รูปโปรเจกต์ที่ 1"
+            style="width: 100%"
+          />
+          <figcaption>โปรเจกต์ : ทำเว็ปไซต์จัดการอพาร์ทเมนต์</figcaption>
+        </figure>
+        <figure>
+      <!-- 3. Contact section -->
+      <!-- - Contact form -->
+      <!-- TODO: สร้าง footer -->
+      <section id="contact">
+        <h2>ช่องทางการติดต่อ</h2>
+        <form action="#" method="post"></form>
+        <address>
+          <p>
+            <strong>อีเมล:</strong>
+            <a href="67160201@go.buu.ac.th">67160201@go.buu.ac.th</a>
+          </p>
+          <p><strong>เบอร์โทรศัพท์:</strong> 061-951-0736</p>
+          <p><strong>ที่อยู่:</strong> มหาวิทยาลัยบูรพา ต.แสนสุข อ.เมือง จ.ชลบุรี</p>
+        </address>
+        <div>
+          <label for="message">ข้อความ:</label><br />
+          <textarea id="message" name="message" rows="4"></textarea>
+        </div>
+        <button type="submit">ส่งข้อความ</button>
+      </section>
+    </main>
+  </body>
+</html>
